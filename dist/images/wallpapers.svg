@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <linearGradient id="wallBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#221D1A"/>
+      <stop offset="50%" stop-color="#2E2620"/>
+      <stop offset="100%" stop-color="#191512"/>
+    </linearGradient>
+    <linearGradient id="goldLeaf" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#DFBE82"/>
+      <stop offset="50%" stop-color="#C89B54"/>
+      <stop offset="100%" stop-color="#8C6229"/>
+    </linearGradient>
+    <linearGradient id="warmGlow" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#DFBE82" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#221D1A" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="walnutTrim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4A2E17"/>
+      <stop offset="50%" stop-color="#6B4423"/>
+      <stop offset="100%" stop-color="#3B2310"/>
+    </linearGradient>
+    <pattern id="geo3d" width="120" height="104" patternUnits="userSpaceOnUse">
+      <path d="M60 0 L120 35 L120 104 L60 69 L0 104 L0 35 Z" fill="none" stroke="#C89B54" stroke-opacity="0.18" stroke-width="1.2"/>
+      <path d="M60 0 L60 69 M0 35 L60 69 L120 35" fill="none" stroke="#DFBE82" stroke-opacity="0.12" stroke-width="1"/>
+      <polygon points="60,2 117,35 60,67 3,35" fill="#C89B54" fill-opacity="0.04"/>
+    </pattern>
+  </defs>
+
+  <!-- Base Luxury Wall -->
+  <rect width="1200" height="900" fill="url(#wallBg)"/>
+  <rect width="1200" height="900" fill="url(#geo3d)"/>
+
+  <!-- Top Sconce Light Wash -->
+  <ellipse cx="340" cy="140" rx="220" ry="300" fill="url(#warmGlow)"/>
+  <ellipse cx="860" cy="140" rx="220" ry="300" fill="url(#warmGlow)"/>
+
+  <!-- Botanical Gold-Leaf Mural Centerpiece -->
+  <g transform="translate(600,470)" opacity="0.88">
+    <path d="M0,260 C-10,120 -20,-40 0,-260" stroke="url(#goldLeaf)" stroke-width="3" fill="none"/>
+    <path d="M-4,150 C-110,90 -180,20 -210,-80 C-120,-60 -50,10 -4,110 Z" fill="url(#goldLeaf)" fill-opacity="0.16" stroke="url(#goldLeaf)" stroke-width="1.5"/>
+    <path d="M4,100 C120,30 200,-40 230,-150 C130,-120 60,-30 4,70 Z" fill="url(#goldLeaf)" fill-opacity="0.18" stroke="url(#goldLeaf)" stroke-width="1.5"/>
+    <path d="M-2,-10 C-95,-85 -140,-175 -135,-270 C-65,-215 -25,-120 -2,-35 Z" fill="url(#goldLeaf)" fill-opacity="0.22" stroke="url(#goldLeaf)" stroke-width="1.5"/>
+    <path d="M2,-70 C85,-145 145,-215 155,-305 C80,-255 35,-165 2,-90 Z" fill="url(#goldLeaf)" fill-opacity="0.14" stroke="url(#goldLeaf)" stroke-width="1.5"/>
+    <circle cx="0" cy="-265" r="7" fill="#DFBE82"/>
+    <circle cx="-210" cy="-82" r="5" fill="#DFBE82"/>
+    <circle cx="230" cy="-152" r="5" fill="#DFBE82"/>
+  </g>
+
+  <!-- Architectural Walnut Moulding Frame -->
+  <rect x="70" y="70" width="1060" height="760" fill="none" stroke="url(#walnutTrim)" stroke-width="16"/>
+  <rect x="92" y="92" width="1016" height="716" fill="none" stroke="#C89B54" stroke-opacity="0.35" stroke-width="1.5"/>
+
+  <!-- Twin Brass Wall Sconces -->
+  <g>
+    <rect x="330" y="135" width="20" height="64" rx="4" fill="url(#goldLeaf)"/>
+    <rect x="336" y="105" width="8" height="32" rx="4" fill="#FFF4DC"/>
+    <rect x="850" y="135" width="20" height="64" rx="4" fill="url(#goldLeaf)"/>
+    <rect x="856" y="105" width="8" height="32" rx="4" fill="#FFF4DC"/>
+  </g>
+
+  <!-- Lower Wainscoting & Console Silhouette -->
+  <rect x="0" y="760" width="1200" height="140" fill="#14110F"/>
+  <rect x="0" y="756" width="1200" height="6" fill="url(#walnutTrim)"/>
+  <text x="600" y="838" text-anchor="middle" fill="#DFBE82" font-family="Georgia, serif" font-size="22" letter-spacing="8" opacity="0.85">3D TEXTURED &amp; BOTANICAL WALLCOVERINGS</text>
+</svg>
